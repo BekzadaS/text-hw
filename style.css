@@ -1,0 +1,30 @@
+.lorem-ipsum{
+    background-color: silver;
+    margin: 60px;
+    padding: 10%;
+}
+
+h1{ 
+    text-align: center;
+
+}
+
+.text{
+    text-align: right;
+    font-style: italic;
+}
+
+.text2{
+    text-align: right;
+}
+.text3{
+    color: rgba(0, 0, 0, 0.938);
+}
+
+.text4{
+    color: rgba(0, 0, 0, 0.571);
+}
+
+.text5{
+    color: rgba(0, 0, 0, 0.092);
+}
